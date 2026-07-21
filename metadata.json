@@ -1,0 +1,6 @@
+{
+  "name": "The Daily Record",
+  "description": "An interactive digital newspaper replica of The Daily Record, featuring editorial columns, section feeds, real-time weather, custom article editing, and tip submission in a classic high-contrast editorial style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
